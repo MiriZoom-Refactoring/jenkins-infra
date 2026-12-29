@@ -18,19 +18,22 @@ def pipelines = [
         name: 'mirizoom-backend-ci',
         description: 'MiriZoom Backend CI/CD Pipeline',
         repositoryUrl: backendRepositoryUrl,
-        scriptPath: 'Jenkinsfile'
+        scriptPath: 'Jenkinsfile',
+        pollSchedule: 'H/3 * * * *'
     ],
     [
         name: 'mirizoom-batch-ci',
         description: 'MiriZoom Batch CI Pipeline',
         repositoryUrl: backendRepositoryUrl,
-        scriptPath: 'Jenkinsfile.batch'
+        scriptPath: 'Jenkinsfile.batch',
+        pollSchedule: 'H/3 * * * *'
     ],
     [
         name: 'mirizoom-frontend-ci',
         description: 'MiriZoom Frontend CI/CD Pipeline',
         repositoryUrl: frontendRepositoryUrl,
-        scriptPath: 'Jenkinsfile'
+        scriptPath: 'Jenkinsfile',
+        pollSchedule: 'H/3 * * * *'
     ],
     [
         name: 'mirizoom-fastapi-ci',
