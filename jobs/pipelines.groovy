@@ -36,7 +36,9 @@ def pipelines = [
         name: 'mirizoom-fastapi-ci',
         description: 'MiriZoom FastAPI CI/CD Pipeline',
         repositoryUrl: fastApiRepositoryUrl,
-        scriptPath: 'Jenkinsfile'
+        scriptPath: 'Jenkinsfile',
+        // Jenkins UI를 외부에 열지 않아 Webhook 대신 GitHub의 변경을 주기적으로 확인합니다.
+        pollSchedule: 'H/3 * * * *'
     ],
     [
         name: 'mirizoom-deploy',
@@ -66,6 +68,15 @@ pipelines.each { pipeline ->
 
         properties {
             disableConcurrentBuilds()
+            if (pipeline.pollSchedule) {
+                pipelineTriggers {
+                    triggers {
+                        pollSCM {
+                            scmpoll_spec(pipeline.pollSchedule)
+                        }
+                    }
+                }
+            }
         }
 
         definition {

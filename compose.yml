@@ -31,8 +31,8 @@ services:
       MIRIZOOM_KAKAO_JS_KEY: ${MIRIZOOM_KAKAO_JS_KEY:-}
 
       BACKEND_REPOSITORY_URL: ${BACKEND_REPOSITORY_URL}
-      FRONTEND_REPOSITORY_URL: ${FRONTEND_REPOSITORY_URL:-https://github.com/KB-IT-s-your-life-PJT-23-4/frontend.git}
-      FASTAPI_REPOSITORY_URL: ${FASTAPI_REPOSITORY_URL:-https://github.com/KB-IT-s-your-life-PJT-23-4/FastApi.git}
+      FRONTEND_REPOSITORY_URL: ${FRONTEND_REPOSITORY_URL:-https://github.com/MiriZoom-Refactoring/frontend.git}
+      FASTAPI_REPOSITORY_URL: ${FASTAPI_REPOSITORY_URL:-https://github.com/MiriZoom-Refactoring/FastApi.git}
       DEPLOY_REPOSITORY_URL: ${DEPLOY_REPOSITORY_URL}
       MIRIZOOM_EC2_SSH_USER: ${MIRIZOOM_EC2_SSH_USER:-ec2-user}
       MIRIZOOM_WEB_HOST: ${MIRIZOOM_WEB_HOST:?MIRIZOOM_WEB_HOST is required}
